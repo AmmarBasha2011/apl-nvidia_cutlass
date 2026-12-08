@@ -1,0 +1,20 @@
+{
+  "name": "nvidia_cutlass",
+  "package": "nvidia-cutlass",
+  "version": "1.0.0",
+  "title": "مكتبة nvidia_cutlass — مكتبة cutlass_cppgen للغة APL للغة APL",
+  "description": "مكتبة cutlass_cppgen للغة APL. كلمات عربية للغة APL تلف حزمة cutlass_cppgen.",
+  "entry": "nvidia_cutlass_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nvidia-cutlass"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nvidia_cutlass"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nvidia_cutlass"
+}
